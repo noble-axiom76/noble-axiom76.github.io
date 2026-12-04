@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蒙宁影院高清在线观看_蒙宁影院品牌官网_原创高清影视内容平台</title>
+<meta name="description" content="蒙宁影院官方网站，专注高清在线观看体验，汇聚原创影视内容与专业创作者社区，打造值得信赖的精品内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1a2e'/%3E%3Cpath d='M24 18v28l22-14z' fill='%23ff5470'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0f0f1a;
+  --bg2:#16162a;
+  --panel:#1d1d33;
+  --panel2:#24243e;
+  --ink:#eef0ff;
+  --muted:#9a9ab8;
+  --line:rgba(255,255,255,.09);
+  --accent:#ff5470;
+  --accent2:#3ee6c4;
+  --accent3:#8a7dff;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+.container{width:min(1200px,92%);margin:0 auto}
+section{scroll-margin-top:120px}
+
+/* ===== 公告条 + 页头 吸顶 ===== */
+.topbar{
+  background:linear-gradient(90deg,#ff5470,#8a7dff 60%,#3ee6c4);
+  color:#0f0f1a;
+  font-size:13px;
+  font-weight:600;
+}
+.topbar .container{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 0;flex-wrap:wrap;
+}
+.topbar .dot{width:7px;height:7px;border-radius:50%;background:#0f0f1a;flex:none;animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.topbar .label{background:#0f0f1a;color:#fff;padding:1px 8px;border-radius:20px;font-size:11px;letter-spacing:.05em;flex:none}
+.topbar span.txt{flex:1;min-width:200px}
+
+.sticky{
+  position:sticky;top:0;z-index:100;
+  background:rgba(15,15,26,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+header.site{
+  display:flex;align-items:center;gap:24px;
+  padding:14px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .logo{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--accent),var(--accent3));
+  display:grid;place-items:center;flex:none;
+  box-shadow:0 4px 18px rgba(255,84,112,.35);
+}
+.brand .logo svg{width:20px;height:20px}
+.brand b{font-size:19px;letter-spacing:.02em}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.12em}
+
+nav.main{display:flex;gap:22px;font-size:14px;flex:1;flex-wrap:wrap}
+nav.main a{color:var(--muted);transition:color .2s;position:relative;padding:4px 0}
+nav.main a:hover{color:var(--ink)}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:width .25s}
+nav.main a:hover::after{width:100%}
+
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-wrap{position:relative}
+.search-wrap input{
+  background:var(--panel);border:1px solid var(--line);color:var(--ink);
+  border-radius:30px;padding:8px 14px 8px 36px;font-size:13px;width:200px;
+  outline:none;transition:border-color .2s,width .25s;
+}
+.search-wrap input:focus{border-color:var(--accent);width:230px}
+.search-wrap .icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.55;width:15px;height:15px;pointer-events:none}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;
+  background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+  font-size:12px;color:var(--muted);padding:10px 14px;display:none;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+.search-hint.show{display:block}
+.search-hint b{color:var(--accent2)}
+.btn-ghost{
+  background:transparent;border:1px solid var(--line);color:var(--ink);
+  border-radius:30px;padding:8px 18px;font-size:13px;transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-solid{
+  background:linear-gradient(135deg,var(--accent),#ff7a90);border:none;color:#fff;
+  border-radius:30px;padding:9px 20px;font-size:13px;font-weight:600;
+  box-shadow:0 6px 20px rgba(255,84,112,.3);transition:.2s;
+}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,84,112,.45)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:7px 10px;font-size:15px}
+
+/* ===== HERO 5:5 ===== */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;top:-180px;right:-140px;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(138,125,255,.28),transparent 65%);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;bottom:-200px;left:-120px;width:460px;height:460px;
+  background:radial-gradient(circle,rgba(62,230,196,.16),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;
+  color:var(--accent2);border:1px solid rgba(62,230,196,.35);border-radius:30px;
+  padding:5px 14px;margin-bottom:20px;text-transform:uppercase;
+}
+.hero h1{font-size:clamp(30px,4.2vw,50px);letter-spacing:-.02em;margin-bottom:18px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:96%}
+.hero .intro{
+  font-size:14px;color:#c3c4dd;background:rgba(255,255,255,.035);
+  border-left:3px solid var(--accent);border-radius:0 12px 12px 0;
+  padding:14px 18px;margin-bottom:26px;
+}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:32px}
+.stats{display:flex;gap:34px;flex-wrap:wrap}
+.stats .item b{font-size:26px;display:block;font-weight:800;letter-spacing:-.02em}
+.stats .item b i{font-style:normal;color:var(--accent);font-size:15px;margin-left:2px}
+.stats .item span{font-size:12px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .main-img{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 30px 70px rgba(0,0,0,.55);
+  aspect-ratio:16/11;
+}
+.hero-visual .main-img img{width:100%;height:100%;object-fit:cover}
+.hero-visual .float-card{
+  position:absolute;left:-22px;bottom:-26px;background:var(--panel2);
+  border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px rgba(0,0,0,.5);
+  max-width:78%;
+}
+.hero-visual .float-card .play-dot{
+  width:40px;height:40px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--accent),var(--accent3));
+  display:grid;place-items:center;
+}
+.hero-visual .float-card .play-dot svg{width:14px;height:14px}
+.hero-visual .float-card b{font-size:13px;display:block}
+.hero-visual .float-card span{font-size:11px;color:var(--muted)}
+
+/* ===== 通用 section ===== */
+.sec{padding:58px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head .left h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.01em}
+.sec-head .left h2 .bar{display:inline-block;width:6px;height:22px;background:var(--accent);border-radius:4px;margin-right:12px;vertical-align:-2px}
+.sec-head .left p{color:var(--muted);font-size:14px;margin-top:8px;max-width:640px}
+.sec-head .link{color:var(--accent2);font-size:13px;border-bottom:1px dashed rgba(62,230,196,.5);padding-bottom:2px;flex:none}
+
+/* 焦点视频 布局：一大幅 + 文字列表 */
+.focus-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+.focus-hero{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s;
+}
+.focus-hero:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.focus-hero .thumb{aspect-ratio:16/9;overflow:hidden;position:relative}
+.focus-hero .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.focus-hero:hover .thumb img{transform:scale(1.04)}
+.focus-hero .thumb .badge{
+  position:absolute;top:12px;left:12px;background:rgba(15,15,26,.8);
+  color:var(--accent2);font-size:11px;padding:4px 10px;border-radius:20px;
+  border:1px solid rgba(62,230,196,.3);backdrop-filter:blur(6px);
+}
+.focus-hero .thumb .play-btn{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.5));
+}
+.focus-hero .thumb .play-btn span{
+  width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.5);display:grid;place-items:center;backdrop-filter:blur(4px);
+  transition:transform .25s;
+}
+.focus-hero .thumb .play-btn span svg{width:18px;height:18px}
+.focus-hero:hover .play-btn span{transform:scale(1.1)}
+.focus-hero .body{padding:20px 22px 22px}
+.focus-hero .body h3{font-size:19px;margin-bottom:10px}
+.focus-hero .body p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.meta-row{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:14px}
+.meta-row span{display:inline-flex;align-items:center;gap:5px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tag{font-size:11px;color:var(--accent2);background:rgba(62,230,196,.1);border:1px solid rgba(62,230,196,.22);padding:2px 10px;border-radius:20px}
+.tag.pink{color:var(--accent);background:rgba(255,84,112,.1);border-color:rgba(255,84,112,.25)}
+.tag.purple{color:var(--accent3);background:rgba(138,125,255,.12);border-color:rgba(138,125,255,.3)}
+
+.v-list{display:flex;flex-direction:column;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.v-item{display:flex;gap:14px;padding:16px 18px;border-bottom:1px solid var(--line);transition:background .2s;align-items:flex-start}
+.v-item:last-child{border-bottom:none}
+.v-item:hover{background:rgba(255,255,255,.035)}
+.v-item .idx{
+  font-size:15px;font-weight:800;color:var(--accent3);flex:none;width:22px;padding-top:2px;
+  font-variant-numeric:tabular-nums;
+}
+.v-item .info{flex:1;min-width:0}
+.v-item .info h3{font-size:14.5px;margin-bottom:5px;font-weight:600}
+.v-item .info p{font-size:12px;color:var(--muted);margin-bottom:7px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.v-item .info .mini{display:flex;gap:12px;font-size:11px;color:var(--muted);flex-wrap:wrap}
+.v-item .act{display:flex;flex-direction:column;gap:7px;flex:none}
+.act-btn{
+  background:transparent;border:1px solid var(--line);color:var(--muted);
+  border-radius:20px;font-size:11px;padding:3px 10px;transition:.2s;white-space:nowrap;
+}
+.act-btn:hover{border-color:var(--accent);color:var(--accent)}
+.act-btn.liked{color:var(--accent);border-color:var(--accent);background:rgba(255,84,112,.1)}
+
+/* 品牌深解析 图文索引 */
+.deepen{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.deepen-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+.deepen-visual{position:sticky;top:130px}
+.deepen-visual .frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.deepen-visual .frame img{width:100%;height:100%;object-fit:cover}
+.deepen-visual .caption{font-size:12px;color:var(--muted);margin-top:12px;padding-left:4px}
+.deepen-text h3{font-size:18px;margin:26px 0 10px;color:var(--ink);position:relative;padding-left:18px}
+.deepen-text h3::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:50%;background:var(--accent2)}
+.deepen-text h3:first-child{margin-top:0}
+.deepen-text p{font-size:14px;color:#c3c4dd;margin-bottom:12px}
+.deepen-text .kw{color:var(--accent2);font-weight:600}
+.board{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px;
+}
+.board .cell{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.board .cell b{display:block;font-size:22px;color:var(--accent2)}
+.board .cell span{font-size:12px;color:var(--muted)}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,border-color .3s;display:flex;flex-direction:column;
+}
+.topic:hover{transform:translateY(-4px);border-color:rgba(138,125,255,.45)}
+.topic .t-img{aspect-ratio:16/10;overflow:hidden}
+.topic .t-img img{width:100%;height:100%;object-fit:cover}
+.topic .t-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.topic .t-body h3{font-size:16px;margin-bottom:8px}
+.topic .t-body p{font-size:12.5px;color:var(--muted);margin-bottom:12px;flex:1}
+.topic .status{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--accent2);margin-bottom:12px}
+.topic .status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent2)}
+.topic .t-list{list-style:none;padding:0;margin:0;border-top:1px dashed var(--line);padding-top:12px}
+.topic .t-list li{font-size:12.5px;color:#b8b9d6;padding:5px 0 5px 16px;position:relative;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topic .t-list li::before{content:"›";position:absolute;left:0;color:var(--accent)}
+
+/* 创作者 双列简介 */
+.creators{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.creator{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;gap:16px;transition:border-color .3s,transform .3s;
+}
+.creator:hover{border-color:rgba(255,84,112,.45);transform:translateY(-3px)}
+.avatar{
+  width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:20px;font-weight:800;color:#fff;
+}
+.avatar.a1{background:linear-gradient(135deg,#ff5470,#8a7dff)}
+.avatar.a2{background:linear-gradient(135deg,#3ee6c4,#0f8f7a)}
+.avatar.a3{background:linear-gradient(135deg,#8a7dff,#3b2f9c)}
+.avatar.a4{background:linear-gradient(135deg,#ffa53e,#ff5470)}
+.avatar.a5{background:linear-gradient(135deg,#3e9eff,#8a7dff)}
+.avatar.a6{background:linear-gradient(135deg,#ff6fb5,#8a7dff)}
+.creator .c-info{flex:1;min-width:0}
+.creator .c-info h3{font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.creator .c-info h3 .role{font-size:10px;color:var(--accent2);border:1px solid rgba(62,230,196,.3);border-radius:20px;padding:1px 8px;font-weight:400}
+.creator .c-info .c-meta{font-size:11.5px;color:var(--muted);margin:5px 0 8px;display:flex;gap:12px;flex-wrap:wrap}
+.creator .c-info p{font-size:12.5px;color:#b8b9d6;margin-bottom:10px}
+.creator .c-info .c-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* 评价 短评列表 */
+.reviews{display:flex;flex-direction:column;gap:14px}
+.review{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:16px 20px;display:flex;gap:14px;align-items:flex-start;
+}
+.review .av{width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff}
+.review .rv-body{flex:1;min-width:0}
+.review .rv-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:5px}
+.review .rv-head b{font-size:13.5px}
+.review .rv-head .star{font-size:11px;color:#ffb13e;letter-spacing:2px}
+.review p{font-size:13px;color:#c3c4dd}
+.review .rv-tag{font-size:11px;color:var(--muted);margin-top:7px}
+
+/* 动态 + 合作 + 投稿 */
+.assist{display:grid;grid-template-columns:1.4fr 1fr;gap:26px}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+}
+.panel h3{font-size:16px;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.panel h3::before{content:"";width:4px;height:16px;border-radius:3px;background:var(--accent)}
+.news-item{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:11.5px;color:var(--accent2);flex:none;font-variant-numeric:tabular-nums;padding-top:2px}
+.news-item div p{font-size:13px;color:#c3c4dd}
+.news-item div small{font-size:11px;color:var(--muted)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.partner{
+  border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:12.5px;
+  color:var(--muted);display:flex;align-items:center;gap:9px;transition:.2s;
+}
+.partner:hover{border-color:var(--accent3);color:var(--ink)}
+.partner .pd{width:8px;height:8px;border-radius:2px;flex:none}
+.submit-box{
+  background:linear-gradient(135deg,rgba(255,84,112,.14),rgba(138,125,255,.14));
+  border:1px solid rgba(138,125,255,.3);border-radius:12px;padding:16px;
+}
+.submit-box p{font-size:12.5px;color:#c3c4dd;margin-bottom:12px}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details.faq-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+}
+details.faq-item summary{
+  cursor:pointer;padding:16px 20px;font-size:14px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";font-size:18px;color:var(--accent);font-weight:400;transition:transform .25s}
+details.faq-item[open] summary::after{transform:rotate(45deg)}
+details.faq-item p{padding:0 20px 18px;font-size:13px;color:var(--muted)}
+
+/* 榜单 compact */
+.rank-tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.rank-tab{
+  background:transparent;border:1px solid var(--line);color:var(--muted);
+  border-radius:20px;padding:6px 16px;font-size:13px;transition:.2s;
+}
+.rank-tab.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.rank-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rank-row{
+  display:flex;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:14px 16px;transition:.2s;
+}
+.rank-row:hover{border-color:rgba(62,230,196,.4)}
+.rank-row .no{font-size:18px;font-weight:800;color:var(--accent3);width:28px;flex:none;font-variant-numeric:tabular-nums}
+.rank-row .no.top{color:var(--accent)}
+.rank-row .rk{flex:1;min-width:0}
+.rank-row .rk b{font-size:13.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-row .rk small{font-size:11.5px;color:var(--muted)}
+.rank-row .hot{font-size:12px;color:var(--accent2);flex:none;font-variant-numeric:tabular-nums}
+
+/* footer */
+footer.site{
+  border-top:1px solid var(--line);background:var(--bg2);padding:52px 0 28px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px;margin-bottom:38px}
+.foot-brand .brand{margin-bottom:14px}
+.foot-brand p{font-size:12.5px;color:var(--muted);margin-bottom:10px;max-width:340px}
+.foot-col h4{font-size:13px;margin-bottom:14px;color:var(--ink)}
+.foot-col a{display:block;font-size:12.5px;color:var(--muted);padding:4px 0;transition:color .2s}
+.foot-col a:hover{color:var(--accent2)}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:22px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);
+  background:var(--panel2);border:1px solid var(--line);color:var(--ink);
+  padding:11px 22px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;
+  transition:.3s;z-index:300;box-shadow:0 14px 40px rgba(0,0,0,.6);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,5,12,.75);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:400;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  width:min(520px,100%);padding:28px;position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:18px;margin-bottom:14px}
+.modal p{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.modal .field{margin-bottom:14px}
+.modal .field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+.modal .field input,.modal .field textarea{
+  width:100%;background:var(--bg);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:10px 14px;font-size:13px;outline:none;font-family:inherit;
+}
+.modal .field input:focus,.modal .field textarea:focus{border-color:var(--accent)}
+.modal .close{
+  position:absolute;right:16px;top:14px;background:none;border:none;color:var(--muted);
+  font-size:22px;line-height:1;
+}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row button{
+  background:var(--bg);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:9px 16px;font-size:13px;transition:.2s;
+}
+.share-row button:hover{border-color:var(--accent);color:var(--accent)}
+.backtop{
+  position:fixed;right:26px;bottom:90px;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;display:grid;place-items:center;
+  box-shadow:0 10px 28px rgba(255,84,112,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop svg{width:18px;height:18px}
+
+/* ===== 响应式 ===== */
+@media (max-width:980px){
+  .hero-grid,.focus-grid,.deepen-grid,.assist{grid-template-columns:1fr}
+  .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .deepen-visual{position:static}
+  .deepen-visual .frame{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--bg2);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:12px 0;gap:0;z-index:99;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 6%;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:inline-block;order:4}
+  .search-wrap{order:3}
+  .search-wrap input{width:140px}
+  .search-wrap input:focus{width:160px}
+  .head-tools{gap:6px}
+  .btn-ghost{display:none}
+  header.site{flex-wrap:wrap;position:relative;gap:12px;padding:12px 0}
+  .brand b{font-size:16px}
+  .hero{padding:36px 0 30px}
+  .hero-visual .float-card{position:relative;left:0;bottom:0;margin-top:14px;max-width:100%}
+  .creators,.rank-list,.faq{grid-template-columns:1fr}
+  .topics{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .board{grid-template-columns:1fr}
+  .sec{padding:42px 0}
+  .act{flex-direction:row}
+  .v-item .act{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 -->
+<div class="topbar">
+  <div class="container">
+    <span class="dot"></span>
+    <span class="label">官方发布</span>
+    <span class="txt">12月新片单上线：8部原创高清紀錄作品、《城市夜航》第二季回归，创作者投稿通道同步开启，报名截至12月18日。</span>
+  </div>
+</div>
+
+<div class="sticky">
+  <div class="container">
+    <header class="site">
+      <a href="#top" class="brand">
+        <span class="logo">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 18v28l22-14z" fill="#fff"/></svg>
+        </span>
+        <span>
+          <b>蒙宁影院</b>
+          <small>MENGNING CINEMA</small>
+        </span>
+      </a>
+      <nav class="main" id="navMain">
+        <a href="#focus">焦点推荐</a>
+        <a href="#story">品牌故事</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#rank">热度榜单</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-wrap">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#9a9ab8" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="text" id="searchInput" placeholder="搜索影片 / 创作者" aria-label="搜索影片或创作者">
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn-ghost" id="shareBtn" type="button">分享</button>
+        <button class="btn-solid" id="submitBtn" type="button">我要投稿</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航">☰</button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<!-- S2 Hero 5:5 -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">品牌官网 · 高清在线观看</span>
+        <h1>蒙宁影院高清在线观看<em>官方网站</em></h1>
+        <p class="lead">一家专注原创影像与高清在线观看体验的视频品牌，为每一位热爱影像的人提供值得信赖的精品内容与温暖的创作者社区。</p>
+        <div class="intro">
+          作为深耕垂直领域的视频内容平台，蒙宁影院官方网站以专业策展与正版版权为底座，持续运营社区生态，把真实、有力量的故事带给更多观众，也把舞台留给坚持创作的你。
+        </div>
+        <div class="hero-actions">
+          <a href="#focus" class="btn-solid">立即观看</a>
+          <a href="#creators" class="btn-ghost">寻找创作者</a>
+          <a href="#topics" class="btn-ghost">浏览专题</a>
+        </div>
+        <div class="stats">
+          <div class="item"><b>3200<i>+</i></b><span>高清原创影片</span></div>
+          <div class="item"><b>86<i>万</i></b><span>社区注册观众</span></div>
+          <div class="item"><b>9.4<i>分</i></b><span>平均口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="main-img">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231a1a2e'/%3E%3Cstop offset='.55' stop-color='%23322b5e'/%3E%3Cstop offset='1' stop-color='%23ff5470'/%3E%3C/linearGradient%3E%3ClinearGradient id='beam' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233ee6c4' stop-opacity='.9'/%3E%3Cstop offset='1' stop-color='%238a7dff' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='610' cy='150' r='78' fill='%23ffd9a0' opacity='.85'/%3E%3Ccircle cx='610' cy='150' r='120' fill='%23ffd9a0' opacity='.12'/%3E%3Cpath d='M0 380 L150 300 L280 350 L420 280 L560 340 L700 290 L800 330 L800 550 L0 550Z' fill='%2310101c' opacity='.9'/%3E%3Cpath d='M0 430 L120 380 L260 420 L400 370 L540 425 L680 385 L800 420 L800 550 L0 550Z' fill='%230a0a14' opacity='.95'/%3E%3Crect x='330' y='395' width='150' height='95' rx='6' fill='%23ff5470' opacity='.9'/%3E%3Crect x='330' y='395' width='150' height='95' rx='6' fill='none' stroke='%23fff' stroke-opacity='.35' stroke-width='2'/%3E%3Cpath d='M390 425 L390 462 L430 443 Z' fill='%23fff'/%3E%3Cpath d='M0 120 L300 -20' stroke='url(%23beam)' stroke-width='3' opacity='.5'/%3E%3Cpath d='M0 200 L360 20' stroke='url(%23beam)' stroke-width='2' opacity='.35'/%3E%3Ccircle cx='180' cy='120' r='3' fill='%23fff'/%3E%3Ccircle cx='260' cy='80' r='2' fill='%23fff' opacity='.8'/%3E%3Ccircle cx='460' cy='110' r='2.5' fill='%233ee6c4'/%3E%3C/svg%3E" alt="蒙宁影院夜色城市天际线与影片播放窗口主视觉" width="800" height="550">
+        </div>
+        <div class="float-card">
+          <span class="play-dot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg>
+          </span>
+          <span>
+            <b>《城市夜航》第二季 · 预告</b>
+            <span>高清 · 原创 · 12月14日首播</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="sec" id="focus">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>焦点推荐 · 蒙宁影院精选</h2>
+        <p>由策展团队从数千部高清影片中挑选出的本期必看内容，兼顾口碑与原创品质，覆盖纪录、剧情与生活影像。</p>
+      </div>
+      <a href="#rank" class="link">查看热度榜单</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-hero" data-keywords="城市 纪录 夜航 高清 原创 蒙宁影院">
+        <div class="thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='n' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d0d20'/%3E%3Cstop offset='1' stop-color='%232a2350'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23n)'/%3E%3Cg opacity='.9'%3E%3Crect x='60' y='190' width='70' height='220' fill='%23181830'/%3E%3Crect x='145' y='140' width='90' height='270' fill='%23202040'/%3E%3Crect x='250' y='220' width='60' height='190' fill='%23151528'/%3E%3Crect x='325' y='100' width='110' height='310' fill='%2324244a'/%3E%3Crect x='450' y='170' width='80' height='240' fill='%231c1c38'/%3E%3Crect x='545' y='210' width='70' height='200' fill='%23141426'/%3E%3Crect x='630' y='150' width='100' height='260' fill='%23222244'/%3E%3C/g%3E%3Cg fill='%23ffd166' opacity='.85'%3E%3Crect x='70' y='210' width='10' height='12'/%3E%3Crect x='95' y='210' width='10' height='12'/%3E%3Crect x='160' y='170' width='12' height='14'/%3E%3Crect x='185' y='170' width='12' height='14'/%3E%3Crect x='160' y='205' width='12' height='14'/%3E%3Crect x='340' y='130' width='14' height='16'/%3E%3Crect x='370' y='130' width='14' height='16'/%3E%3Crect x='340' y='170' width='14' height='16'/%3E%3Crect x='400' y='170' width='14' height='16'/%3E%3Crect x='465' y='200' width='12' height='14'/%3E%3Crect x='490' y='200' width='12' height='14'/%3E%3Crect x='650' y='180' width='14' height='16'/%3E%3Crect x='680' y='180' width='14' height='16'/%3E%3Crect x='650' y='220' width='14' height='16'/%3E%3C/g%3E%3Cpath d='M0 420 Q200 380 400 405 T800 390 L800 450 L0 450Z' fill='%23080812'/%3E%3Cpath d='M330 430 L380 300 L430 430' stroke='%233ee6c4' stroke-width='2' fill='none' opacity='.5'/%3E%3Ccircle cx='380' cy='290' r='6' fill='%233ee6c4'/%3E%3C/svg%3E" alt="《城市夜航》第二季夜色楼宇与灯光勾勒的航拍画面" width="800" height="450">
+          <span class="badge">本期焦点</span>
+          <div class="play-btn"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span></div>
+        </div>
+        <div class="body">
+          <h3>《城市夜航》第二季：凌晨四点，城市还没睡</h3>
+          <p>十二集纪录短片，跟随夜班司机、便利店店长与急诊护士，记录一座城市在深夜里的呼吸。全部素材以电影级摄影机拍摄，蒙宁影院高清在线观看版本保留原声与原始调色。</p>
+          <div class="meta-row">
+            <span>导演 森野</span>
+            <span>12 集 · 已上线 8 集</span>
+            <span>播放 128.6 万</span>
+          </div>
+          <div class="tags">
+            <span class="tag">城市探索</span>
+            <span class="tag pink">原创纪录</span>
+            <span class="tag purple">高清在线观看</span>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn-solid" type="button" data-toast="已加入片单，打开蒙宁影院即可高清在线观看">加入片单</button>
+            <button class="btn-ghost act-share" type="button">分享本片</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="v-list">
+        <div class="v-item" data-keywords="深夜 食堂 美食 治愈 蒙宁影院">
+          <span class="idx">01</span>
+          <div class="info">
+            <h3>深夜食堂：只开三小时的十平米小店</h3>
+            <p>镜头守着一口汤锅和一张折叠桌，看完你会想在冬天里去巷口吃一碗热面。</p>
+            <div class="mini"><span>烟火频道</span><span>播放 54.2万</span><span>收藏 1.8万</span></div>
+          </div>
+          <div class="act">
+            <button class="act-btn like-btn" type="button" data-count="3214">赞 3214</button>
+            <button class="act-btn fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+        <div class="v-item" data-keywords="手作 木工 匠人 纪录 蒙宁影院">
+          <span class="idx">02</span>
+          <div class="info">
+            <h3>一把椅子的四十七天：木工匠人的手艺账</h3>
+            <p>从选料到上蜡，全过程无加速实拍，看一件家具如何在匠人手里慢慢成形。</p>
+            <div class="mini"><span>手作研究所</span><span>播放 38.7万</span><span>收藏 1.2万</span></div>
+          </div>
+          <div class="act">
+            <button class="act-btn like-btn" type="button" data-count="2417">赞 2417</button>
+            <button class="act-btn fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+        <div class="v-item" data-keywords="户外 徒步 高原 旅行 蒙宁影院">
+          <span class="idx">03</span>
+          <div class="info">
+            <h3>海拔四千米的清晨：高原徒步三天两夜</h3>
+            <p>没有华丽转场，只有风雪、喘息和日出。一部拍给普通徒步者的真实攻略。</p>
+            <div class="mini"><span>山野记录者</span><span>播放 46.1万</span><span>收藏 2.3万</span></div>
+          </div>
+          <div class="act">
+            <button class="act-btn like-btn" type="button" data-count="3890">赞 3890</button>
+            <button class="act-btn fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+        <div class="v-item" data-keywords="科技 前沿 影像 器材 测评 蒙宁影院">
+          <span class="idx">04</span>
+          <div class="info">
+            <h3>万元级摄影机实战测评：夜景与高动态范围</h3>
+            <p>同一场景、同一参数，四台机器对照拍摄，用实测画面说话，不吹参数。</p>
+            <div class="mini"><span>镜头实验室</span><span>播放 29.5万</span><span>收藏 9860</span></div>
+          </div>
+          <div class="act">
+            <button class="act-btn like-btn" type="button" data-count="1855">赞 1855</button>
+            <button class="act-btn fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+        <div class="v-item" data-keywords="访谈 人物 创作幕后 蒙宁影院">
+          <span class="idx">05</span>
+          <div class="info">
+            <h3>访谈｜把镜头对准自己家的年轻导演</h3>
+            <p>她用手机拍完了奶奶的一年四季，这部片让很多观众第一次给家人打了长电话。</p>
+            <div class="mini"><span>放映室</span><span>播放 21.4万</span><span>收藏 7300</span></div>
+          </div>
+          <div class="act">
+            <button class="act-btn like-btn" type="button" data-count="1466">赞 1466</button>
+            <button class="act-btn fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4/M15 品牌深度解析 图文索引 -->
+<section class="sec deepen" id="story">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>蒙宁影院品牌故事与关键词深度解析</h2>
+        <p>为什么观众愿意留在这里？我们从内容、技术与社区三件事，讲清蒙宁影院高清在线观看背后的品牌逻辑。</p>
+      </div>
+    </div>
+    <div class="deepen-grid">
+      <div class="deepen-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 625'%3E%3Cdefs%3E%3ClinearGradient id='v' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23201c3d'/%3E%3Cstop offset='1' stop-color='%230d0d1a'/%3E%3C/linearGradient%3E%3ClinearGradient id='rib' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ff5470'/%3E%3Cstop offset='1' stop-color='%238a7dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='500' height='625' fill='url(%23v)'/%3E%3Cg opacity='.85'%3E%3Crect x='60' y='80' width='380' height='230' rx='14' fill='none' stroke='url(%23rib)' stroke-width='3'/%3E%3Crect x='86' y='106' width='328' height='150' rx='6' fill='%23151528'/%3E%3Cpath d='M220 155 L220 210 L272 182 Z' fill='%23ff5470'/%3E%3Cpath d='M86 272 L414 272' stroke='%233ee6c4' stroke-width='2' stroke-dasharray='8 8'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='150' cy='400' r='34' fill='%233ee6c4' opacity='.9'/%3E%3Ccircle cx='250' cy='400' r='34' fill='%23ff5470' opacity='.9'/%3E%3Ccircle cx='350' cy='400' r='34' fill='%238a7dff' opacity='.9'/%3E%3C/g%3E%3Cg fill='%23e9eaff' font-family='sans-serif'%3E%3Ctext x='135' y='406' font-size='20' font-weight='700'%3E创%3C/text%3E%3Ctext x='235' y='406' font-size='20' font-weight='700'%3E看%3C/text%3E%3Ctext x='335' y='406' font-size='20' font-weight='700'%3E评%3C/text%3E%3C/g%3E%3Crect x='100' y='470' width='300' height='10' rx='5' fill='%23252545'/%3E%3Crect x='100' y='470' width='210' height='10' rx='5' fill='url(%23rib)'/%3E%3Crect x='100' y='500' width='300' height='10' rx='5' fill='%23252545'/%3E%3Crect x='100' y='500' width='140' height='10' rx='5' fill='%233ee6c4'/%3E%3Crect x='100' y='530' width='300' height='10' rx='5' fill='%23252545'/%3E%3Crect x='100' y='530' width='260' height='10' rx='5' fill='%238a7dff'/%3E%3Ctext x='100' y='590' fill='%239a9ab8' font-family='sans-serif' font-size='14'%3E蒙宁影院 · 品牌数据看板%3C/text%3E%3C/svg%3E" alt="蒙宁影院品牌数据看板插画：创作、观看、评价三项指标" width="500" height="625">
+        </div>
+        <div class="caption">蒙宁影院品牌数据看板 · 内容、观看与口碑三项核心指标</div>
+      </div>
+      <div class="deepen-text">
+        <h3>一、为什么是“高清在线观看”</h3>
+        <p>对一家视频品牌来说，“高清”不是一句宣传语，而是从拍摄、转码到播放全链路的工程标准。蒙宁影院官方网站自建立起，就把<span class="kw">高清在线观看</span>作为底层承诺：我们与创作者约定原始素材的交付规范，采用自适应码率技术，在不同网络条件下优先保证画面稳定与色彩准确。你在片单里看到的每一部作品，都经过至少三次画质复核，字幕时间轴、混音电平与原始调色都会被逐条比对。</p>
+        <p>高清在线观看的价值还在于“没有损耗地看见细节”。一部纪录片的质感，往往藏在夜戏里的一盏路灯、手部特写时的皮肤纹理、窗外雨滴落在玻璃上的层次。我们希望观众在蒙宁影院打开影片时，看到的是创作者希望被看到的那一帧，而不是被二次压缩过的模糊轮廓。</p>
+        <h3>二、原创正版如何支撑内容生态</h3>
+        <p>蒙宁影院坚持原创正版路线，所有上架内容均与创作者签署授权协议，收益按播放与订阅分成，结算透明可查。我们建立了从投稿、审核、上架到复盘的完整流程，创作者可以在后台看到作品的播放曲线、完播率与观众评价关键词。这套机制让<span class="kw">内容生态</span>形成正循环：优质内容获得更多曝光与分账，创作者有底气继续拍摄下一部作品。</p>
+        <p>在垂直领域的选品上，我们不追求大而全，而是把有限的首页位置留给真实、有温度的影像。城市纪录、手作、户外、家庭影像、音乐现场，这些题材共同构成了蒙宁影院的品牌性格——不喧哗，但耐看。行业领先的分账比例与透明的审核标准，是我们对创作者最实在的诚意。</p>
+        <h3>三、社区是平台真正的护城河</h3>
+        <p>影片播完不是终点。蒙宁影院为每部作品保留评论区、观后感与创作手记，观众可以写下一段长评，也可以给创作者留言提问。很多创作者告诉我们，最早坚持拍下去的动力，就来自深夜收到的一条观众留言。这种<span class="kw">陪伴</span>感，是算法推荐无法替代的。</p>
+        <p>我们同时运营线上专题企划与线下放映活动，每季度举办一次创作者见面会，把社区从屏幕延伸到现实。从用户首选到值得信赖，蒙宁影院花了数年时间，一点点把“看片”变成“一起看片”。这也是我们理解的品牌故事：不靠口号，而靠一部部作品与一次次真实的相遇慢慢长出来。</p>
+        <h3>四、数据之外，我们更在意口碑</h3>
+        <p>平台目前拥有超过 3200 部高清原创影片，社区注册观众 86 万，但内部考核的第一指标并非播放量，而是观众口碑评分与创作者留存率。我们相信，当观众愿意为好内容花时间，当创作者愿意在平台上长期耕耘，商业结果只是自然发生的副产品。持续运营、用户至上、匠心出品，这些词在蒙宁影院不是挂在墙上的标语，而是每天都要兑现的工作标准。</p>
+        <div class="board">
+          <div class="cell"><b>3200+</b><span>高清原创影片</span></div>
+          <div class="cell"><b>86万</b><span>社区注册观众</span></div>
+          <div class="cell"><b>98%</b><span>创作者续约率</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="sec" id="topics">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>专题企划 · 品牌原创发布</h2>
+        <p>蒙宁影院每季度推出的主题策展，围绕一个具体命题组织影片、访谈与线下活动，让内容生态持续生长。</p>
+      </div>
+      <a href="#creators" class="link">认识策展人</a>
+    </div>
+    <div class="topics">
+      <article class="topic" data-keywords="城市 在地文化 夜航 蒙宁影院">
+        <div class="t-img">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='c1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23151530'/%3E%3Cstop offset='1' stop-color='%234b2f5e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23c1)'/%3E%3Cpath d='M0 300 L90 240 L180 290 L270 230 L360 280 L450 235 L540 285 L640 240 L640 400 L0 400Z' fill='%230b0b18'/%3E%3Cg fill='%23ffd166' opacity='.8'%3E%3Ccircle cx='120' cy='270' r='4'/%3E%3Ccircle cx='300' cy='255' r='4'/%3E%3Ccircle cx='470' cy='265' r='4'/%3E%3C/g%3E%3Cpath d='M0 240 L640 180' stroke='%233ee6c4' stroke-width='2' opacity='.5' stroke-dasharray='6 8'/%3E%3Ccircle cx='320' cy='210' r='10' fill='%23ff5470'/%3E%3C/svg%3E" alt="城市夜航专题封面：夜色天际线与航线虚线" width="640" height="400">
+        </div>
+        <div class="t-body">
+          <div class="status">持续更新中</div>
+          <h3>城市夜航计划</h3>
+          <p>走入十二座城市的后半夜，记录那些不被注意的岗位与时刻。每一集都配一份创作手记与拍摄清单。</p>
+          <ul class="t-list">
+            <li>凌晨四点，环城公交的第一班</li>
+            <li>夜班编辑部里的一杯凉咖啡</li>
+            <li>城市天台上看日出的三个人</li>
+          </ul>
+        </div>
+      </article>
+      <article class="topic" data-keywords="手作 匠心 技艺 蒙宁影院">
+        <div class="t-img">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23241a12'/%3E%3Cg stroke='%23c98f4d' stroke-width='3' fill='none' opacity='.9'%3E%3Cpath d='M150 330 L150 120 L230 120'/%3E%3Cpath d='M230 120 L230 250 L310 250'/%3E%3Cpath d='M310 250 L310 150 L390 150'/%3E%3Cpath d='M390 150 L390 290 L470 290'/%3E%3C/g%3E%3Cg fill='%23e8b06a'%3E%3Crect x='120' y='330' width='400' height='14' rx='7' opacity='.6'/%3E%3Ccircle cx='150' cy='120' r='9'/%3E%3Ccircle cx='310' cy='150' r='9'/%3E%3Ccircle cx='470' cy='290' r='9'/%3E%3C/g%3E%3Cpath d='M480 100 L560 180' stroke='%23ff5470' stroke-width='3' opacity='.7'/%3E%3C/svg%3E" alt="木工匠人手艺账专题封面：工序线与工具节点" width="640" height="400">
+        </div>
+        <div class="t-body">
+          <div class="status">更新至 6 集</div>
+          <h3>匠人手上的尺度</h3>
+          <p>探访六位手作人，从木工、陶艺到皮具，用不加速的镜头记录一件器物的完整诞生过程。</p>
+          <ul class="t-list">
+            <li>四十七天，一把椅子的诞生</li>
+            <li>陶轮上的第七十二次失败</li>
+            <li>老皮匠的针脚与工具清单</li>
+          </ul>
+        </div>
+      </article>
+      <article class="topic" data-keywords="家庭 影像 温柔 纪录 蒙宁影院">
+        <div class="t-img">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23f2e6d8'/%3E%3Ccircle cx='480' cy='110' r='56' fill='%23f4b860' opacity='.8'/%3E%3Cpath d='M0 320 Q160 260 320 310 T640 300 L640 400 L0 400Z' fill='%23cdae8b' opacity='.6'/%3E%3Crect x='120' y='220' width='150' height='110' rx='8' fill='%23a87e58'/%3E%3Cpath d='M105 220 L195 165 L285 220Z' fill='%237d5a3c'/%3E%3Crect x='170' y='265' width='40' height='65' fill='%23f2e6d8'/%3E%3Cg stroke='%237d5a3c' stroke-width='3' fill='none'%3E%3Cpath d='M360 340 L360 250 Q420 210 480 250 L480 340'/%3E%3C/g%3E%3Ccircle cx='420' cy='235' r='18' fill='%23e0916b'/%3E%3C/svg%3E" alt="家庭影像专题封面：暖色房屋与手绘人物剪影" width="640" height="400">
+        </div>
+        <div class="t-body">
+          <div class="status">长期征集中</div>
+          <h3>把镜头对准家</h3>
+          <p>鼓励用手机或家用摄影机记录家人的日常，我们提供拍摄模板与后期指导，优秀作品将在官网首页推荐。</p>
+          <ul class="t-list">
+            <li>奶奶的一年四季，用手机拍完</li>
+            <li>给爸妈录一段他们年轻时的歌</li>
+            <li>年夜饭桌上的十个长镜头</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵 双列 -->
+<section class="sec" id="creators" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>创作者矩阵 · 蒙宁影院的长期伙伴</h2>
+        <p>他们来自不同城市与行业，用镜头记录各自相信的东西。点击头像可查看创作者档案与代表作品。</p>
+      </div>
+      <a href="#faq" class="link">成为创作者</a>
+    </div>
+    <div class="creators">
+      <article class="creator">
+        <div class="avatar a1">森</div>
+        <div class="c-info">
+          <h3>森野 <span class="role">签约创作者</span></h3>
+          <div class="c-meta"><span>擅长：城市纪录 / 夜拍</span><span>作品 42</span><span>粉丝 18.6万</span></div>
+          <p>纪录片导演，习惯凌晨出门拍一座城市。代表作《城市夜航》系列、《天台上的日出》。在蒙宁影院持续更新原创纪录作品，希望把被忽略的日常拍得体面而有尊严。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="森野|纪录片导演，擅长城市夜拍与长镜头叙事。作品 42 部，粉丝 18.6 万。代表作品《城市夜航》系列。">查看档案</button>
+          </div>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar a2">阿</div>
+        <div class="c-info">
+          <h3>阿箬的灶 <span class="role">美食创作者</span></h3>
+          <div class="c-meta"><span>擅长：美食 / 治愈影像</span><span>作品 68</span><span>粉丝 24.3万</span></div>
+          <p>做过七年餐厅后厨，现在把一口锅和一张桌子拍成影片。她的视频几乎不加速，观众说看完会饿，也会想家。蒙宁影院美食频道常驻创作者，擅长用声音与细节讲述食物。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="阿箬的灶|前餐厅后厨，现为美食影像创作者。作品 68 部，粉丝 24.3 万。以不加加速的实拍与真实环境声著称。">查看档案</button>
+          </div>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar a3">镜</div>
+        <div class="c-info">
+          <h3>镜头实验室 <span class="role">器材测评</span></h3>
+          <div class="c-meta"><span>擅长：科技 / 深度测评</span><span>作品 51</span><span>粉丝 15.8万</span></div>
+          <p>一支由摄影师与工程师组成的测评团队，坚持同一场景、同一参数对照拍摄，不吹参数、不站队品牌。每期附完整测试素材与参数表，是很多创作者的购机参考。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="镜头实验室|摄影师与工程师组成的测评团队。作品 51 部，粉丝 15.8 万。坚持对照实拍与参数透明，拒绝软文式测评。">查看档案</button>
+          </div>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar a4">山</div>
+        <div class="c-info">
+          <h3>山野记录者 <span class="role">户外创作者</span></h3>
+          <div class="c-meta"><span>擅长：户外 / 旅行见闻</span><span>作品 37</span><span>粉丝 12.9万</span></div>
+          <p>徒步爱好者，拍片七年。他的镜头里有风雪、有疲惫，也有一碗热汤。作品多为实地跟拍，附带路线攻略与装备清单，被户外社区称为“最不摆拍的徒步纪录”。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="山野记录者|徒步七年，专注户外跟拍。作品 37 部，粉丝 12.9 万。每部影片附路线攻略与装备清单，记录真实疲惫与风景。">查看档案</button>
+          </div>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar a5">禾</div>
+        <div class="c-info">
+          <h3>禾木手作 <span class="role">手作创作者</span></h3>
+          <div class="c-meta"><span>擅长：手作 / 匠人访谈</span><span>作品 29</span><span>粉丝 9.7万</span></div>
+          <p>木工与陶艺双修的创作者，擅长用长镜头记录制作过程。她相信器物会留下人的痕迹，也相信慢下来的观众看得到。蒙宁影院匠人专题的主力创作者之一。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="禾木手作|木工与陶艺创作者。作品 29 部，粉丝 9.7 万。以长镜头记录器物诞生全过程，主张慢工与真实手感。">查看档案</button>
+          </div>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar a6">小</div>
+        <div class="c-info">
+          <h3>小满放映室 <span class="role">人物访谈</span></h3>
+          <div class="c-meta"><span>擅长：访谈 / 文化观察</span><span>作品 24</span><span>粉丝 7.2万</span></div>
+          <p>前杂志编辑，现做影像访谈。她的提问温和但有锋芒，常把镜头留给沉默的那几秒。栏目《把镜头对准自己》在蒙宁影院连载两季，口碑稳定在 9 分以上。</p>
+          <div class="c-actions">
+            <button class="act-btn author-btn" type="button" data-author="小满放映室|前杂志编辑，现为影像访谈创作者。作品 24 部，粉丝 7.2 万。栏目《把镜头对准自己》连载两季，以留白式提问见长。">查看档案</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 热度榜 + 评价 -->
+<section class="sec" id="rank">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>热度榜单与观众口碑</h2>
+        <p>数据每周更新，榜单按播放、收藏与口碑综合计算。我们更愿意把它当成一份观众用时间投出来的片单。</p>
+      </div>
+    </div>
+
+    <div class="rank-tabs">
+      <button class="rank-tab active" type="button">热度榜</button>
+      <button class="rank-tab" type="button">新人榜</button>
+      <button class="rank-tab" type="button">口碑榜</button>
+    </div>
+
+    <div class="rank-list">
+      <div class="rank-row">
+        <span class="no top">1</span>
+        <div class="rk"><b>城市夜航 · 第二季</b><small>森野 · 纪录</small></div>
+        <span class="hot">128.6万</span>
+      </div>
+      <div class="rank-row">
+        <span class="no top">2</span>
+        <div class="rk"><b>深夜食堂：十平米小店</b><small>阿箬的灶 · 美食</small></div>
+        <span class="hot">96.2万</span>
+      </div>
+      <div class="rank-row">
+        <span class="no">3</span>
+        <div class="rk"><b>海拔四千米的清晨</b><small>山野记录者 · 户外</small></div>
+        <span class="hot">84.7万</span>
+      </div>
+      <div class="rank-row">
+        <span class="no">4</span>
+        <div class="rk"><b>一把椅子的四十七天</b><small>禾木手作 · 手作</small></div>
+        <span class="hot">73.1万</span>
+      </div>
+      <div class="rank-row">
+        <span class="no">5</span>
+        <div class="rk"><b>万元级摄影机实战测评</b><small>镜头实验室 · 科技</small></div>
+        <span class="hot">61.4万</span>
+      </div>
+      <div class="rank-row">
+        <span class="no">6</span>
+        <div class="rk"><b>把镜头对准自己 · 第二季</b><small>小满放映室 · 访谈</small></div>
+        <span class="hot">52.8万</span>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:52px">
+      <div class="left">
+        <h2 style="font-size:22px"><span class="bar"></span>观众怎么说</h2>
+      </div>
+      <span style="font-size:12px;color:var(--muted)">共 1286 条评价 · 平均 9.4 分</span>
+    </div>
+
+    <div class="reviews">
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#ff5470,#8a7dff)">林</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>林间散步</b><span class="star">★★★★★</span></div>
+          <p>《城市夜航》让我第一次认真看完一部纪录片的片尾字幕。高清在线观看的画面质感非常稳，尤其是夜戏，路灯的光晕一点不糊。</p>
+          <div class="rv-tag">口碑 · 纪录频道</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#3ee6c4,#0f8f7a)">陈</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>陈小满</b><span class="star">★★★★☆</span></div>
+          <p>作为常年看片的人，蒙宁影院的片单选得比较克制，没有那种一眼看上去就是流水线的内容。扣一星是因为希望增加更多字幕样式。</p>
+          <div class="rv-tag">平台体验 · 建议</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#ffa53e,#ff5470)">阿</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>阿吉在高原</b><span class="star">★★★★★</span></div>
+          <p>徒步那部片子的题材太真实了，负重、喘气、扎营都在画面里。看完直接报名了平台的投稿，也想把自己走过的路线拍出来。</p>
+          <div class="rv-tag">创作者体验 · 户外</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#3e9eff,#8a7dff)">周</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>周工的剪辑台</b><span class="star">★★★★★</span></div>
+          <p>器材测评是我每周必看的栏目，对照实拍的方式很专业，参数表也公开。作为从业者，很少见到这么不软的视频内容，值得信赖。</p>
+          <div class="rv-tag">专业评测 · 科技</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#ff6fb5,#8a7dff)">苏</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>苏打水不加冰</b><span class="star">★★★★☆</span></div>
+          <p>手作那期看完就去买了块木头。不过视频有点长，建议出一条二十分钟的精简版，方便通勤看。</p>
+          <div class="rv-tag">内容长度 · 手作</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="av" style="background:linear-gradient(135deg,#8a7dff,#3b2f9c)">老</div>
+        <div class="rv-body">
+          <div class="rv-head"><b>老郭看片</b><span class="star">★★★★★</span></div>
+          <p>用了三年，最打动我的是评论区氛围。大家认真讨论片子本身，很少有人吵架。这种社区氛围真的需要持续运营才能维持。</p>
+          <div class="rv-tag">社区氛围 · 长期用户</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 辅助区：企业动态 + 合作 + 投稿 -->
+<section class="sec" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="assist">
+      <div class="panel">
+        <h3>企业动态与内容更新</h3>
+        <div class="news-item">
+          <time>2026-12-01</time>
+          <div>
+            <p>《城市夜航》第二季正式上线，首批 8 集高清版本同步开放。</p>
+            <small>官方发布 · 纪录频道</small>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-11-24</time>
+          <div>
+            <p>蒙宁影院创作者扶持计划启动，本季度新增 30 个原创项目名额。</p>
+            <small>创作者中心 · 投稿与分账</small>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-11-12</time>
+          <div>
+            <p>平台全量上线自适应高清码率，弱网环境下的播放稳定性提升明显。</p>
+            <small>产品与技术 · 高清在线观看</small>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-10-30</time>
+          <div>
+            <p>“把镜头对准家”专题征集结束，共收到 412 部投稿，入选结果已公示。</p>
+            <small>专题企划 · 家庭影像</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>合作品牌与伙伴</h3>
+        <div class="partners">
+          <div class="partner"><span class="pd" style="background:#ff5470"></span>北岸放映厅</div>
+          <div class="partner"><span class="pd" style="background:#3ee6c4"></span>山野装备社</div>
+          <div class="partner"><span class="pd" style="background:#8a7dff"></span>禾木工坊</div>
+          <div class="partner"><span class="pd" style="background:#ffa53e"></span>镜头实验室联盟</div>
+        </div>
+        <div class="submit-box">
+          <p>你也有想被看见的作品？蒙宁影院长期开放投稿通道，支持高清原始文件上传与创作指导。</p>
+          <button class="btn-solid" type="button" id="submitBtn2" style="width:100%">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 FAQ + 联系 -->
+<section class="sec" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <div class="left">
+        <h2><span class="bar"></span>帮助中心与联系投稿</h2>
+        <p>关于高清在线观看、投稿流程与账号问题，这里整理了最常见的六个问题。仍需要帮助可邮件联系官方客服。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details class="faq-item" open>
+        <summary>蒙宁影院的高清在线观看支持哪些清晰度？</summary>
+        <p>平台提供自适应码率，最高支持 4K 与 HDR 版本（视片源而定）。系统会根据网络状况自动切换，也可在播放器内手动锁定清晰度，保证观看过程稳定。</p>
+      </details>
+      <details class="faq-item">
+        <summary>投稿需要准备什么格式的文件？</summary>
+        <p>建议上传 H.264 或 H.265 编码的原始文件，分辨率不低于 1080P，音频采样率 48kHz。若能提供独立字幕文件与调色说明，审核与上架会更快。</p>
+      </details>
+      <details class="faq-item">
+        <summary>创作者的分账是怎么计算的？</summary>
+        <p>分账由播放时长分成与订阅分成两部分组成，按月结算，后台可见明细。签约创作者另有季度扶持奖励，具体比例以创作者协议为准。</p>
+      </details>
+      <details class="faq-item">
+        <summary>如何成为蒙宁影院的签约创作者？</summary>
+        <p>先通过投稿入口提交至少一部完整作品，审核通过后可在创作者中心申请签约。我们会综合考量内容质量、更新稳定性与社区表现。</p>
+      </details>
+      <details class="faq-item">
+        <summary>影片下架后还能继续观看吗？</summary>
+        <p>下架通常由版权期限或创作者申请引起。已加入个人片单的影片会在下架前提前通知，并提供观看期限说明。</p>
+      </details>
+      <details class="faq-item">
+        <summary>遇到播放卡顿或音画不同步怎么办？</summary>
+        <p>可先尝试切换清晰度或刷新页面。若问题持续，请把片名、设备与网络环境发送至官方客服邮箱，技术团队会在一个工作日内回复。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="logo">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 18v28l22-14z" fill="#fff"/></svg>
+          </span>
+          <span>
+            <b>蒙宁影院</b>
+            <small>MENGNING CINEMA</small>
+          </span>
+        </div>
+        <p>蒙宁影院官方网站，专注原创高清影像与在线观看体验，持续运营创作者社区，让真实的影像被更多人看见。</p>
+        <p>官方客服邮箱：service@mengning-cinema.example</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">热度榜单</a>
+        <a href="#story">品牌故事</a>
+      </div>
+      <div class="foot-col">
+        <h4>创作者</h4>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#faq">投稿指南</a>
+        <a href="#faq">分账说明</a>
+        <a href="#faq">签约申请</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于我们</h4>
+        <a href="#story">企业简介</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#top">官方网站</a>
+        <a href="#faq">联系客服</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蒙宁影院官方网站 · 版权所有 · 持续运营中</span>
+      <span>品牌备案号：蒙ICP备2026-0086号 · 内容版权归原创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast"></div>
+
+<!-- 通用弹窗 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navMain = document.getElementById('navMain');
+  if(navToggle && navMain){
+    navToggle.addEventListener('click', function(){
+      navMain.classList.toggle('open');
+      navToggle.textContent = navMain.classList.contains('open') ? '✕' : '☰';
+    });
+    navMain.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navMain.classList.remove('open');
+        navToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索提示 / 筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchData = [
+    {k:'城市夜航', d:'纪录 · 森野 · 12集更新中'},
+    {k:'深夜食堂', d:'美食 · 阿箬的灶 · 高清在线观看'},
+    {k:'木工四十七天', d:'手作 · 禾木手作'},
+    {k:'高原徒步', d:'户外 · 山野记录者 · 附路线攻略'},
+    {k:'摄影机测评', d:'科技 · 镜头实验室'},
+    {k:'把镜头对准自己', d:'访谈 · 小满放映室'}
+  ];
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var v = this.value.trim();
+      if(!v){
+        searchHint.classList.remove('show');
+        searchHint.innerHTML = '';
+        return;
+      }
+      var hit = searchData.filter(function(item){
+        return item.k.indexOf(v) > -1 || item.d.indexOf(v) > -1;
+      });
+      if(hit.length){
+        searchHint.innerHTML = hit.slice(0,4).map(function(item){
+          return '找到 <b>' + item.k + '</b> · ' + item.d;
+        }).join('<br>');
+      }else{
+        searchHint.innerHTML = '未找到与「' + v + '」相关的内容，试试“城市”“手作”“户外”等关键词，或按回车进入 <b>全站搜索</b>。';
+      }
+      searchHint.classList.add('show');
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        var v = this.value.trim();
+        showToast(v ? '正在全站搜索「' + v + '」，即将跳转结果页' : '请输入搜索关键词');
+      }
+    });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search-wrap')) searchHint.classList.remove('show');
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + num;
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到个人片单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 通用弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mDesc = document.getElementById('modalDesc');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+
+  function openModal(title, desc, bodyHTML){
+    mTitle.textContent = title;
+    mDesc.textContent = desc || '';
+    mBody.innerHTML = bodyHTML || '';
+    mask.classList.add('show');
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  mClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* ---------- 分享 ---------- */
+  function buildShare(){
+    return '<div class="share-row">'
+      + '<button type="button" data-share="wechat">微信</button>'
+      + '<button type="button" data-share="weibo">微博</button>'
+      + '<button type="button" data-share="qq">QQ</button>'
+      + '<button type="button" data-share="copy">复制链接</button>'
+      + '</div>';
+  }
+  function bindShare(){
+    mBody.querySelectorAll('[data-share]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var type = b.getAttribute('data-share');
+        if(type === 'copy'){
+          var link = 'https://www.mengning-cinema.example/focus';
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(link).then(function(){
+              showToast('链接已复制，可分享给朋友');
+            }).catch(function(){
+              showToast('复制失败，请手动选择链接复制');
+            });
+          }else{
+            showToast('链接已生成：' + link);
+          }
+        }else{
+          var names = {wechat:'微信', weibo:'微博', qq:'QQ'};
+          showToast('已打开' + names[type] + '分享面板');
+        }
+        closeModal();
+      });
+    });
+  }
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享蒙宁影院', '把这部高清原创影片分享给你的朋友，让好内容被更多人看见。', buildShare());
+    bindShare();
+  });
+
+  document.querySelectorAll('.act-share').forEach(function(b){
+    b.addEventListener('click', function(){
+      openModal('分享《城市夜航》第二季', '选择分享渠道，或复制链接手动发送。', buildShare());
+      bindShare();
+    });
+  });
+
+  /* ---------- 投稿 ---------- */
+  function openSubmit(){
+    openModal('投稿入口', '填写基本信息后，创作者中心会与你联系。我们长期征集原创高清影像作品。',
+      '<div class="field"><label>创作者昵称</label><input type="text" id="sfName" placeholder="例如：山野记录者"></div>'
+      + '<div class="field"><label>作品标题</label><input type="text" id="sfTitle" placeholder="请填写影片标题"></div>'
+      + '<div class="field"><label>作品简介</label><textarea id="sfDesc" rows="3" placeholder="一句话说明你的作品与拍摄背景"></textarea></div>'
+      + '<button class="btn-solid" type="button" id="sfGo" style="width:100%">提交投稿申请</button>');
+    var go = document.getElementById('sfGo');
+    go.addEventListener('click', function(){
+      var n = document.getElementById('sfName').value.trim();
+      var t = document.getElementById('sfTitle').value.trim();
+      if(!n || !t){
+        showToast('请填写创作者昵称与作品标题');
+        return;
+      }
+      closeModal();
+      showToast('投稿已提交，官方将在 3 个工作日内回复');
+    });
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+
+  /* ---------- 作者档案 ---------- */
+  document.querySelectorAll('.author-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var raw = b.getAttribute('data-author') || '';
+      var parts = raw.split('|');
+      openModal(parts[0] || '创作者档案', parts[1] || '', 
+        '<div style="font-size:13px;color:#9a9ab8;background:#0f0f1a;border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:14px">'
+        + '擅长领域：' + (parts[1] ? parts[1].slice(0, 22) : '影像创作') + '<br>'
+        + '合作方式：可参与平台专题企划、联合放映与创作者扶持计划。</div>'
+        + '<button class="btn-solid" type="button" style="margin-top:16px;width:100%" id="followBtn">关注该创作者</button>');
+      var fb = document.getElementById('followBtn');
+      if(fb){
+        fb.addEventListener('click', function(){
+          closeModal();
+          showToast('已关注，新作品上线会第一时间通知你');
+        });
+      }
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('details.faq-item').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        document.querySelectorAll('details.faq-item').forEach(function(other){
+          if(other !== d) other.open = false;
+        });
+      }
+    });
+  });
+
+  /* ---------- 数据标签切换 ---------- */
+  document.querySelectorAll('.rank-tab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.rank-tab').forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      showToast('已切换到' + tab.textContent);
+    });
+  });
+
+  /* ---------- 按钮 toast ---------- */
+  document.querySelectorAll('[data-toast]').forEach(function(b){
+    b.addEventListener('click', function(){
+      showToast(b.getAttribute('data-toast'));
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
